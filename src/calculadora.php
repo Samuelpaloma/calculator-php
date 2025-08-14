@@ -32,6 +32,7 @@ class Calculadora {
                 return $this->dividir($a, $b);
             default:
                 throw new InvalidArgumentException("Operación no válida");
+                
         }
     }
 }
