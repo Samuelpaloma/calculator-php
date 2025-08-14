@@ -24,6 +24,7 @@ while (true) {
         echo "Resultado: $num1 $op $num2 = $resultado\n\n";
     } catch (Exception $e) {
         echo "Error: " . $e->getMessage() . "\n\n";
+        // Si ocurre un error, se vuelve a solicitar la operación
     }
 }
 
