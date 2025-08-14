@@ -12,6 +12,7 @@ while (true) {
     $num1 = trim(fgets(STDIN));
     
     if ($num1 === 'quit') break;
+    // Validar que el primer número sea numérico
     
     echo "Ingrese operación (+, -, *, /): ";
     $op = trim(fgets(STDIN));
