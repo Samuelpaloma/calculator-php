@@ -22,6 +22,7 @@ while (true) {
     try {
         $resultado = $calc->calcular($op, floatval($num1), floatval($num2));
         echo "Resultado: $num1 $op $num2 = $resultado\n\n";
+        // Después de una operación exitosa, se puede salir o continuar
     } catch (Exception $e) {
         echo "Error: " . $e->getMessage() . "\n\n";
         // Si ocurre un error, se vuelve a solicitar la operación
